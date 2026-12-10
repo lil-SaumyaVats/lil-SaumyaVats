@@ -15,8 +15,7 @@ Exploring bioinformatics and AI
 
 🔭 &nbsp;I'm currently working on **a couple of projects &amp; experiments**  
 🌱 &nbsp;I'm currently learning **Python, data analysis, computational biology &amp; AI/ML..**  
-👯 &nbsp;I'm looking to collaborate on **interesting research projects and small tool. 
-🤔 &nbsp;I'm looking for help with **getting better at open source**  
+👯 &nbsp;I'm looking to collaborate on interesting research projects and tools.   
 😄 &nbsp;Pronouns: **she/her**  
 
 
