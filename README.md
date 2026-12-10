@@ -11,22 +11,22 @@
 ### 🚀 About Me
 
 I study biology, learn code, and build things in between.  
-Exploring bioinformatics and AI &amp; whatever rabbit hole I fall into next
+Exploring bioinformatics and AI
 
 🔭 &nbsp;I'm currently working on **a couple of projects &amp; experiments**  
-🌱 &nbsp;I'm currently learning **Python, data analysis, computational biology &amp; a bit of AI..**  
-👯 &nbsp;I'm looking to collaborate on **interesting projects and small tools that solve real problems**  
+🌱 &nbsp;I'm currently learning **Python, data analysis, computational biology &amp; AI/ML..**  
+👯 &nbsp;I'm looking to collaborate on **interesting research projects and small tool. 
 🤔 &nbsp;I'm looking for help with **getting better at open source**  
 😄 &nbsp;Pronouns: **she/her**  
-⚡ &nbsp;Fun fact: **professional overthinker**
+
 
 ### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"
+alt="NumPy" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
