@@ -35,7 +35,7 @@ I'm a B.Tech Bioinformatics student interested in computational biology, genomic
 ### 🌱 Currently Exploring
 
 Computational Biology · Genomics · AI/ML
-```
+
 
 ### 🔗 Connect With Me
 
