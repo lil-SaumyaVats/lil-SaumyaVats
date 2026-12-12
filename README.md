@@ -10,26 +10,32 @@
 
 ### 🚀 About Me
 
-I study biology, learn code, and build things in between.  
-Exploring bioinformatics and AI
+I'm a B.Tech Bioinformatics student interested in computational biology, genomics, data analysis, and AI/ML. Currently exploring the use of Python and data visualisation for biological data analysis and developing practical tools.
 
-🔭 &nbsp;I'm currently working on **a couple of projects &amp; experiments**  
-🌱 &nbsp;I'm currently learning **Python, data analysis, computational biology &amp; AI/ML..**  
 👯 &nbsp;I'm looking to collaborate on interesting research projects and tools.   
 😄 &nbsp;Pronouns: **she/her**  
 
 
-### 🛠️ Tech Stack
+### 🛠️ Languages & Technologies
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"
-alt="NumPy" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
+
+### 🔧 Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+### 🌱 Currently Exploring
+
+Computational Biology · Genomics · AI/ML
+```
 
 ### 🔗 Connect With Me
 
